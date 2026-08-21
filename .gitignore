@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+venv/
+.venv/
+env/
+
+# Model weights (auto-downloaded)
+*.pt
+*.onnx
+*.engine
+
+# Data / outputs
+data/*
+!data/.gitkeep
+output/*
+!output/.gitkeep
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+
+# Logs
+*.log
